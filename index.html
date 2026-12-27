@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Office of the Director — National Institute of Engineering &amp; Applied Sciences (Mock Profile)</title>
+  <meta name="color-scheme" content="light dark" />
+  <meta
+    name="description"
+    content="Official institutional leadership profile template for a Director or Principal of an engineering and science institute, featuring mock data inspired by Dr. A. P. J. Abdul Kalam."
+  />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("director-portal-theme");
+        if (t === "dark" || t === "light") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230e223d'/%3E%3Cpath d='M32 10L50 18V33C50 44 42 52 32 56C22 52 14 44 14 33V18L32 10Z' fill='none' stroke='%23d4a84f' stroke-width='3'/%3E%3Ccircle cx='32' cy='31' r='6' fill='%23d4a84f'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Reading Progress Hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Top Institutional Utility Strip -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span>Office of the Director</span>
+        <span aria-hidden="true">·</span>
+        <span class="utility-pill">Mock Institutional Data</span>
+      </div>
+      <div class="utility-right">
+        <a href="mailto:director.office@nias-mock.edu.in">director.office@nias-mock.edu.in</a>
+        <span aria-hidden="true">|</span>
+        <a href="https://dypcoeiincubationcentre.com/index.html" target="_blank" rel="noopener noreferrer">
+          Incubation Center, DYPCOEI ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Executive Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="crest-brand" data-scroll-top aria-label="Office of the Director Home">
+        <svg class="crest-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 3L41 10V23.5C41 33.8 33.7 41.8 24 45C14.3 41.8 7 33.8 7 23.5V10L24 3Z" fill="#0e223d" stroke="#b88b3a" stroke-width="2" />
+          <path d="M16 20H32M24 14V34M18 34H30" stroke="#f0cf85" stroke-width="1.8" stroke-linecap="round" />
+          <circle cx="24" cy="20" r="3" fill="#b88b3a" />
+        </svg>
+        <span class="crest-text">
+          <strong>Office of the Director</strong>
+          <small>National Institute of Engineering &amp; Applied Sciences</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#address" class="nav-link" data-section="address">Message</a>
+        <a href="#initiatives" class="nav-link" data-section="initiatives">Initiatives</a>
+        <a href="#pillars" class="nav-link" data-section="pillars">Vision</a>
+        <a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a>
+        <a href="#tenure" class="nav-link" data-section="tenure">Ledger</a>
+        <a href="#office" class="nav-link" data-section="office">Office</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle Light and Dark Theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </span>
+          <span id="theme-label">Ivory</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#address" class="mobile-link">Director’s Message</a>
+      <a href="#initiatives" class="mobile-link">Strategic Initiatives</a>
+      <a href="#pillars" class="mobile-link">Vision &amp; Governance</a>
+      <a href="#portfolio" class="mobile-link">Academic Portfolio</a>
+      <a href="#tenure" class="mobile-link">Leadership Ledger</a>
+      <a href="#office" class="mobile-link">Office Correspondence</a>
+    </nav>
+    <div class="mobile-footer">
+      <span class="mono-label">Mock Institutional Profile</span>
+      <a href="mailto:director.office@nias-mock.edu.in" class="mobile-email">director.office@nias-mock.edu.in</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div id="top"></div>
+
+    <!-- ==================== EXECUTIVE HERO ==================== -->
+    <section class="hero-section" id="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <!-- Mandatory Mock Director Portrait -->
+          <figure class="portrait-frame">
+            <div class="portrait-media">
+              <img
+                src="assets/director-portrait.jpg"
+                alt="Mock formal academic portrait of the Institute Director (Dr. A. P. J. Abdul Kalam placeholder profile)"
+                class="portrait-img"
+                width="640"
+                height="800"
+                loading="eager"
+                decoding="async"
+              />
+              <div class="portrait-ribbon">Director &amp; Principal · Official Profile</div>
+            </div>
+            <figcaption class="portrait-caption">
+              <strong>Dr. A. P. J. Abdul Kalam</strong>
+              <span>Director &amp; Principal (Mock Profile)</span>
+              <span class="mock-tag">Mock Portrait &amp; Sample Data</span>
+            </figcaption>
+          </figure>
+
+          <!-- Executive Address & Key Indicators -->
+          <div class="hero-content">
+            <p class="hero-kicker">Institutional Leadership Profile</p>
+            <h1 class="hero-name">Dr. A. P. J. Abdul Kalam</h1>
+            <p class="hero-designation">
+              Director &amp; Principal · National Institute of Engineering &amp; Applied Sciences (Mock Institution)
+            </p>
+            <hr class="hero-rule" aria-hidden="true" />
+            <p class="hero-statement">
+              Committed to building a research-driven, inclusive, and ethically grounded technical
+              institution—where rigorous academic inquiry, translational innovation, and youth
+              mentorship converge to serve national and global progress.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#initiatives" class="btn-primary">
+                <span>View Strategic Initiatives</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#office" class="btn-secondary">
+                <span>Office Correspondence</span>
+              </a>
+            </div>
+
+            <div class="indicators-grid" aria-label="Mock institutional key indicators">
+              <div class="indicator-cell">
+                <strong class="indicator-num" data-count="38" data-suffix="+">38+</strong>
+                <span class="indicator-label">Years in Academic &amp; Research Leadership</span>
+              </div>
+              <div class="indicator-cell">
+                <strong class="indicator-num" data-count="140" data-suffix="+">140+</strong>
+                <span class="indicator-label">Mock Peer-Reviewed Publications</span>
+              </div>
+              <div class="indicator-cell">
+                <strong class="indicator-num" data-count="18" data-suffix="">18</strong>
+                <span class="indicator-label">Mock Patents &amp; Tech Transfers</span>
+              </div>
+              <div class="indicator-cell">
+                <strong class="indicator-num" data-count="24" data-suffix="k+">24k+</strong>
+                <span class="indicator-label">Graduates &amp; Scholars Mentored</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DIRECTOR'S MESSAGE & CAMPUS ==================== -->
+    <section class="section section-alt" id="address">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker mono-label">01 / FROM THE DIRECTOR’S DESK</span>
+            <h2 class="section-title">Message to Scholars, Faculty &amp; Partners</h2>
+          </div>
+          <p class="section-intro">
+            Illustrative leadership address demonstrating how an institute Director or Principal
+            communicates institutional mission, standards, and stewardship.
+          </p>
+        </div>
+
+        <div class="message-grid reveal">
+          <figure class="campus-figure">
+            <img
+              src="assets/campus-atrium.jpg"
+              alt="Mock architectural photograph of an engineering and science institute campus courtyard and glass research atrium"
+              class="campus-img"
+              width="1200"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <span>Central Research Atrium &amp; Academic Courtyard</span>
+              <span>Mock Campus Visual</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <blockquote class="message-quote">
+              “A great institute does more than confer degrees; it awakens curiosity, strengthens
+              character, and empowers young minds to build solutions worthy of society’s trust.”
+            </blockquote>
+            <p class="message-body">
+              Across our academic departments, laboratories, and campus incubation cells, our shared
+              priority is clear: anchor teaching in first principles, invest in interdisciplinary
+              research, and preserve an open environment of mentorship and integrity.
+            </p>
+            <p class="message-body">
+              As engineering and science evolve rapidly, we invite industry leaders, academic peers,
+              alumni, and prospective scholars to collaborate with us in shaping resilient,
+              sustainable, and socially responsible innovation.
+            </p>
+
+            <div class="signature-block">
+              <div>
+                <strong>Dr. A. P. J. Abdul Kalam (Mock)</strong>
+                <span>Ph.D. · D.Sc. (Hon.) · Director &amp; Principal</span>
+              </div>
+              <a href="#pillars" class="btn-secondary">Read Institutional Vision →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STRATEGIC INITIATIVES ==================== -->
+    <section class="section" id="initiatives">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker mono-label">02 / STRATEGIC INITIATIVES &amp; MILESTONES</span>
+            <h2 class="section-title">Institutional Programs &amp; Academic Impact</h2>
+          </div>
+          <p class="section-intro">
+            Filter initiatives across research, accreditation, incubation, and student welfare.
+            Select any initiative card to inspect its complete mock executive dossier.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter institutional initiatives">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All Initiatives <span class="count-badge" id="count-all">6</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="research" role="tab" aria-selected="false">
+            Research &amp; Innovation
+          </button>
+          <button type="button" class="filter-btn" data-filter="accreditation" role="tab" aria-selected="false">
+            Accreditation &amp; Quality
+          </button>
+          <button type="button" class="filter-btn" data-filter="industry" role="tab" aria-selected="false">
+            Industry &amp; Incubation
+          </button>
+          <button type="button" class="filter-btn" data-filter="student" role="tab" aria-selected="false">
+            Student Development
+          </button>
+        </div>
+
+        <div class="initiatives-grid reveal" id="initiatives-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VISION & GOVERNANCE PILLARS ==================== -->
+    <section class="section section-alt" id="pillars">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker mono-label">03 / VISION &amp; GOVERNANCE</span>
+            <h2 class="section-title">Four Pillars of Institutional Excellence</h2>
+          </div>
+          <p class="section-intro">
+            Explore the guiding governance charter directing academic quality, research
+            translation, student ethics, and transparent administration.
+          </p>
+        </div>
+
+        <div class="pillars-layout reveal">
+          <div class="pillar-tabs" id="pillar-tabs" role="tablist" aria-label="Governance pillars"></div>
+          <div class="pillar-stage" id="pillar-stage" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACADEMIC & ADMINISTRATIVE PORTFOLIO ==================== -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker mono-label">04 / LEADERSHIP PORTFOLIO</span>
+            <h2 class="section-title">Academic, Research &amp; Advisory Domains</h2>
+          </div>
+          <p class="section-intro">
+            Select a domain to examine institutional responsibilities, scientific focus areas,
+            national advisory roles, and illustrative benchmarks.
+          </p>
+        </div>
+
+        <div class="domains-layout reveal">
+          <div class="domain-list" id="domain-list"></div>
+          <div class="domain-inspector" id="domain-inspector" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TENURE LEDGER, ENDORSEMENTS & HONORS ==================== -->
+    <section class="section section-alt" id="tenure">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker mono-label">05 / ACADEMIC TENURE &amp; RECOGNITION</span>
+            <h2 class="section-title">Leadership Ledger &amp; Institutional Voices</h2>
+          </div>
+          <p class="section-intro">
+            Illustrative chronological record of executive appointments, mock institutional
+            honours, and governing body endorsements.
+          </p>
+        </div>
+
+        <div class="ledger-layout reveal">
+          <div class="tenure-table" id="tenure-table"></div>
+
+          <aside class="endorsements-panel" aria-label="Institutional endorsements">
+            <div class="endorsement-header">
+              <span class="mono-label">Institutional Voices</span>
+              <div class="endorsement-controls">
+                <button type="button" class="icon-btn" id="prev-quote" aria-label="Previous endorsement">←</button>
+                <span class="mono-label" id="quote-counter">01 / 03</span>
+                <button type="button" class="icon-btn" id="next-quote" aria-label="Next endorsement">→</button>
+              </div>
+            </div>
+            <blockquote class="endorsement-quote" id="endorsement-quote"></blockquote>
+          </aside>
+        </div>
+
+        <div class="honors-strip reveal" id="honors-strip"></div>
+      </div>
+    </section>
+
+    <!-- ==================== OFFICE CORRESPONDENCE ==================== -->
+    <section class="section" id="office">
+      <div class="container">
+        <div class="office-card reveal">
+          <div>
+            <span class="section-kicker mono-label">06 / OFFICIAL CORRESPONDENCE</span>
+            <h2 class="office-title">Connect with the Office of the Director</h2>
+            <p class="office-copy">
+              For academic collaborations, keynote invitations, accreditation delegations, research
+              partnerships, or campus incubation inquiries, submit a formal message below.
+            </p>
+
+            <div class="office-info-list">
+              <div class="office-info-item">
+                <span class="mono-label">INSTITUTE ADDRESS (MOCK)</span>
+                <strong>Administrative Block, Level 2</strong>
+                <span>National Institute of Engineering &amp; Applied Sciences, Pune – 410507</span>
+              </div>
+              <div class="office-info-item">
+                <span class="mono-label">OFFICE HOURS</span>
+                <span>Monday – Friday · 09:30 AM to 05:00 PM IST (Prior Appointment)</span>
+              </div>
+            </div>
+
+            <button type="button" class="copy-email-btn" id="copy-email-btn">
+              <span class="copy-email-text">
+                <span class="mono-label">Official Secretariat Email</span>
+                <strong>director.office@nias-mock.edu.in</strong>
+              </span>
+              <span class="copy-badge" id="copy-badge">Copy</span>
+            </button>
+
+            <div class="portal-links">
+              <a href="#initiatives" class="portal-pill">Research Cell</a>
+              <a href="#pillars" class="portal-pill">Governance Charter</a>
+              <a href="https://dypcoeiincubationcentre.com/index.html" target="_blank" rel="noopener noreferrer" class="portal-pill">
+                Incubation Center ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="office-form" id="office-form" aria-describedby="form-feedback" novalidate>
+            <div>
+              <span class="mono-label" id="inquiry-type-label">PURPOSE OF CORRESPONDENCE</span>
+              <div class="choice-group" id="inquiry-type-chips" role="radiogroup" aria-labelledby="inquiry-type-label">
+                <button type="button" class="choice-chip active" role="radio" aria-checked="true" data-value="Academic Collaboration">Academic Collaboration</button>
+                <button type="button" class="choice-chip" role="radio" aria-checked="false" data-value="Keynote Invitation">Keynote Invitation</button>
+                <button type="button" class="choice-chip" role="radio" aria-checked="false" data-value="Research & Incubation">Research &amp; Incubation</button>
+                <button type="button" class="choice-chip" role="radio" aria-checked="false" data-value="Institutional Visit">Institutional Visit</button>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <label class="field">
+                <span class="mono-label">Name &amp; Designation *</span>
+                <input type="text" id="input-name" name="name" autocomplete="name" placeholder="Dr. / Prof. / Representative" required />
+              </label>
+              <label class="field">
+                <span class="mono-label">Official Email *</span>
+                <input type="email" id="input-email" name="email" autocomplete="email" placeholder="name@institution.edu" required />
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="mono-label">Institution / Organization</span>
+              <input type="text" id="input-org" name="organization" autocomplete="organization" placeholder="University, Council, or Organization Name" />
+            </label>
+
+            <label class="field">
+              <span class="mono-label">Subject &amp; Brief Details *</span>
+              <textarea
+                id="input-message"
+                name="message"
+                rows="4"
+                placeholder="Outline the proposed collaboration, invitation date, or official inquiry..."
+                required
+              ></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">
+                <span>Submit Official Inquiry</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <span class="form-feedback mono-label" id="form-feedback" role="status" aria-live="polite"></span>
+            </div>
+            <p class="form-disclaimer mono-label">Mock correspondence form — validated locally; no data is transmitted externally.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== INSTITUTIONAL FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>Office of the Director</strong>
+          <p>
+            Institutional leadership profile template designed for a Director or Principal of an
+            engineering, science, or higher education institute. All names, portraits, figures, and
+            achievements displayed here are mock placeholder data.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Navigation</h3>
+          <ul>
+            <li><a href="#address">Director’s Message</a></li>
+            <li><a href="#initiatives">Strategic Initiatives</a></li>
+            <li><a href="#pillars">Vision &amp; Governance</a></li>
+            <li><a href="#portfolio">Academic Portfolio</a></li>
+            <li><a href="#tenure">Leadership Ledger</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Office &amp; Links</h3>
+          <ul>
+            <li><a href="#office">Official Correspondence</a></li>
+            <li><a href="mailto:director.office@nias-mock.edu.in">director.office@nias-mock.edu.in</a></li>
+            <li>
+              <a href="https://dypcoeiincubationcentre.com/index.html" target="_blank" rel="noopener noreferrer">
+                Incubation Center, DYPCOEI ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Office of the Director · Mock Institutional Profile</span>
+        <span>
+          <a
+            href="https://dypcoeiincubationcentre.com/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-credit-link"
+          >
+            Designed by Incubation Center, DYPCOEI
+          </a>
+        </span>
+        <button type="button" class="footer-top-link" data-scroll-top aria-label="Scroll back to top">
+          <span>Back to Top</span>
+          <span aria-hidden="true">↑</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- ==================== INITIATIVE DOSSIER MODAL ==================== -->
+  <div
+    class="modal-backdrop"
+    id="dossier-modal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="modal-panel">
+      <div class="modal-topbar">
+        <div class="modal-meta-left">
+          <span class="mono-label accent-text" id="modal-id">DOSSIER // 01</span>
+          <span class="mono-label" id="modal-year">2026</span>
+        </div>
+        <div class="modal-controls">
+          <button type="button" class="icon-btn" id="modal-prev" aria-label="Previous initiative">← Prev</button>
+          <button type="button" class="icon-btn" id="modal-next" aria-label="Next initiative">Next →</button>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close dossier">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
